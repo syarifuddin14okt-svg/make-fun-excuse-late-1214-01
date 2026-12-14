@@ -2,11 +2,11 @@
 
 # One Line: The Funniest Excuse for Being Late
 
-> Sorry, a goose claimed my car, laid three eggs in the driver's seat, and rejected mediation.
+> Sorry, a goose claimed my car, laid three eggs in the driver's seat, and rejected mediation; my insurer now lists her as primary driver.
 
 ## Why it works
 
-One deadpan sentence, three escalating specifics — the claimed car, the three eggs, the refused mediation — and no explanation. The legal tone applied to a goose is the joke, and it lands in two seconds.
+One deadpan sentence, escalating specifics — the claimed car, the three eggs, the refused mediation, the insurer's ruling — and no explanation. The legal tone applied to a goose is the joke, and it lands in two seconds.
 
 ## Run
 

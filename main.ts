@@ -2,7 +2,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const line =
-  "Sorry, a goose claimed my car, laid three eggs in the driver's seat, and rejected mediation.";
+  "Sorry, a goose claimed my car, laid three eggs in the driver's seat, and rejected mediation; my insurer now lists her as primary driver.";
 
 const trimmed = line.trim();
 if (
